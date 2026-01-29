@@ -1,4 +1,4 @@
-import Message from "../compement/Message";
+
 
 type Message = {
     id: string;
@@ -9,7 +9,13 @@ type Props = {
 };
 function Messages(props: Props) {
 const messages= props.messages;
-    return messages.map((message:Message)=> <Message texte={message.texte}/>)
+
+    return (<section>
+{messages.map((message:Message)=> (<article>
+        <h1>{message.texte}</h1>
+        <h2>{message.id}</h2>
+    </article>))}
+    </section>);
 
     
 }; 
