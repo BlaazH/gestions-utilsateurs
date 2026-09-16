@@ -1,5 +1,11 @@
 import { useState } from "react";
+<<<<<<< HEAD:src/pages/Users.tsx
 import Message from "../compement/Message";
+=======
+import Message from "../../compement/Message";
+import { USERS } from '../../utils/data';
+
+>>>>>>> b8b7b5f (nv):src/pages/users/Users.tsx
 
 type User ={
     id: string;
